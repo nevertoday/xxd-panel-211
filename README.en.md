@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 211｜Semantic-colour Geometric Vignette
+# XXD Panel 211｜Clear Colour-Block Scene · Flat Simplification · Travel Guide
 
 **Compresses a photo into one small geometric colour-block graphic, with colours chosen for what the subject is.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Travel photos can feel cluttered when tree shadows and buildings crowd the frame. This style picks a few clean colours and paints a small scene on a pale ground.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Thin stripes lift the tram"><br><strong>Thin stripes lift the tram</strong><br>In the image of the tram on the water, the two orange-red carriages are painted solid and weighty, while the water beneath the track is very pale, with a few thin stripes caught in the faint reflection. Heavy above, light below: the whole train seems to skim across the water.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Borrow the blue sky for the white cloud"><br><strong>Borrow the blue sky for the white cloud</strong><br>In the smiling-cloud image, thick black lines with rounded ends stick out on both sides, keeping the original doodle gesture. The cloud is white in the original photo, so it would blend into an ivory page; instead, the sky's blue is borrowed to colour the cloud, bringing its edges into view.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Build the prompt in three steps: pick two to four key colours from the original photo and clean them up; pair them with a near-white pale ground; then reduce the scene to a small, flat geometric vignette and leave plenty of the frame empty. Finish with a few fine lines of type in the open space, using a clear contrast in size.
+
+Copy this line:
+
+> Pick two to four key colours from the original photo, brighten and clean them up, and pair them with an extremely pale near-white ground. Reduce the subject to a small, flat geometric colour-block vignette, leave plenty of open space, and add a few light, fine lines of type.
+
+**When to use it:** Use it for travel photos with clear colours or small everyday scenes: a seaside town, the Eiffel Tower at sunset, a tram on the water, or a cloud with a bit of character.
+
+**Formerly:** Semantic-colour Geometric Vignette<br>**Keywords:** Geometric shapes · Meaning-led colour · Solid colour blocks · Small subject · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 211 prompt.
 
-- **What it looks like:** Only two to five visual memories of your photo are kept and assembled into one small graphic of simple geometric shapes, solid colour blocks, symbolic outlines and a little layering; it can sit off-centre, against an edge or be cropped. Colours are chosen for their meaning: the two to four colours in the photo that best stand for the subject's identity, setting, material, season or mood, such as leaf colour for a plant, facade colour for a building, clothing colour for a person, or the colours of water and light for the sea, then brightened and cleaned into a main colour, a secondary colour and an accent. The background is a very light, near-white tone with wide whitespace all around and a few small words placed lightly in it.
-- **Keywords:** Geometric shapes · Meaning-led colour · Solid colour blocks · Small subject · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

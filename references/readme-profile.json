@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 211｜Semantic-colour Geometric Vignette: keeps only two to five visual memories of a photo and rebuilds them as one small minimal geometric vignette — simple geometric shapes, solid colour blocks, symbolic outlines and a little layering — placed off-centre, against an edge or cropped in wide negative space. Colours are chosen for meaning rather than decoration: two to four core colours that stand for the subject's identity, setting, material, season or mood (leaf colour for plants, facade colour for buildings, clothing colour for people, water and light for the sea), brightened and cleaned into clear main, secondary and accent roles on a very light near-white ground, with a few small words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-211 or asks for minimal geometric spot graphics with meaning-driven colour from a photo.",
+  "skill_description": "XXD Panel 211｜Clear Colour-Block Scene · Flat Simplification · Travel Guide: keeps only two to five visual memories of a photo and rebuilds them as one small minimal geometric vignette — simple geometric shapes, solid colour blocks, symbolic outlines and a little layering — placed off-centre, against an edge or cropped in wide negative space. Colours are chosen for meaning rather than decoration: two to four core colours that stand for the subject's identity, setting, material, season or mood (leaf colour for plants, facade colour for buildings, clothing colour for people, water and light for the sea), brightened and cleaned into clear main, secondary and accent roles on a very light near-white ground, with a few small words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-211 or asks for minimal geometric spot graphics with meaning-driven colour from a photo.",
   "short_description": "清亮色块风景·扁平图形概括·旅行指南：把照片压成一枚几何色块小图形，颜色按主体身份、材质或季节来选",
   "zh-CN": {
     "name": "清亮色块风景·扁平图形概括·旅行指南",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Semantic-colour Geometric Vignette",
+    "name": "Clear Colour-Block Scene · Flat Simplification · Travel Guide",
+    "old_name": "Semantic-colour Geometric Vignette",
+    "open": "Travel photos can feel cluttered when tree shadows and buildings crowd the frame. This style picks a few clean colours and paints a small scene on a pale ground.",
+    "points": [
+      {
+        "title": "Thin stripes lift the tram",
+        "text": "In the image of the tram on the water, the two orange-red carriages are painted solid and weighty, while the water beneath the track is very pale, with a few thin stripes caught in the faint reflection. Heavy above, light below: the whole train seems to skim across the water.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Borrow the blue sky for the white cloud",
+        "text": "In the smiling-cloud image, thick black lines with rounded ends stick out on both sides, keeping the original doodle gesture. The cloud is white in the original photo, so it would blend into an ivory page; instead, the sky's blue is borrowed to colour the cloud, bringing its edges into view.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "Build the prompt in three steps: pick two to four key colours from the original photo and clean them up; pair them with a near-white pale ground; then reduce the scene to a small, flat geometric vignette and leave plenty of the frame empty. Finish with a few fine lines of type in the open space, using a clear contrast in size.",
+    "trick_prompt": "Pick two to four key colours from the original photo, brighten and clean them up, and pair them with an extremely pale near-white ground. Reduce the subject to a small, flat geometric colour-block vignette, leave plenty of open space, and add a few light, fine lines of type.",
+    "when": "Use it for travel photos with clear colours or small everyday scenes: a seaside town, the Eiffel Tower at sunset, a tram on the water, or a cloud with a bit of character.",
     "tagline": "Compresses a photo into one small geometric colour-block graphic, with colours chosen for what the subject is.",
     "look": "Only two to five visual memories of your photo are kept and assembled into one small graphic of simple geometric shapes, solid colour blocks, symbolic outlines and a little layering; it can sit off-centre, against an edge or be cropped. Colours are chosen for their meaning: the two to four colours in the photo that best stand for the subject's identity, setting, material, season or mood, such as leaf colour for a plant, facade colour for a building, clothing colour for a person, or the colours of water and light for the sea, then brightened and cleaned into a main colour, a secondary colour and an accent. The background is a very light, near-white tone with wide whitespace all around and a few small words placed lightly in it.",
     "traits": ["Geometric shapes", "Meaning-led colour", "Solid colour blocks", "Small subject", "Wide whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "意味に基づく配色の幾何学小品",
-    "tagline": "写真を幾何学的な色面の小さな図形にまとめ、色は主役の正体、素材、季節に合わせて選びます。",
+    "name": "澄んだ色面の風景・フラットな図形表現・旅行ガイド",
+    "old_name": "意味に基づく配色の幾何学小品",
+    "open": "外で撮った写真は、木の影や建物がぎゅっと詰まって、雑然と見えることがあります。このスタイルでは、すっきりした色をいくつか選び、明るい背景に小さな風景を描きます。",
+    "points": [
+      {
+        "title": "細い横線で電車を軽やかに",
+        "text": "水上を走る電車の絵では、オレンジがかった赤の車両が2両、しっかり濃く塗られています。一方、レールの下の水面は淡く、うっすらとした車両の映り込みに、細い横線がいくつか入っています。上は重く、下は軽いので、列車全体が水面を滑っていくように見えます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "青空の色を雲に借りる",
+        "text": "笑顔の白い雲の絵では、両側に太くて先が丸い黒い線が伸び、元の落書きのタッチが残っています。元の写真では雲は白く、生成り色の紙に置くと背景に溶け込んでしまいます。そこで雲を空色で塗り、輪郭が見えるようにしています。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "プロンプトは3段階で組み立てます。まず元の写真から中心になる色を2〜4色選び、澄んだ色に整えます。次に白に近い明るい背景を合わせ、風景を小さなフラットな幾何学の図形にまとめて、画面いっぱいには描かないようにします。最後に空いた場所へ細い文字を数行置き、文字の大きさに差をつければ十分です。",
+    "trick_prompt": "元の写真から中心になる色を2〜4色抽出して灰色みを取り、白に近いごく明るい背景と組み合わせる。主役を小さなフラットな幾何学の色面による小品にまとめ、大きく余白を取り、軽やかな細い文字を少し添える。",
+    "when": "色がはっきりした旅行写真や日常の小さな風景に使えます。海辺の町、夕日の中のエッフェル塔、水上を走る電車、あるいはおもしろい雲などに向いています。",
+    "tagline": "写真を小さな幾何学の色面による図形にまとめ、主役の正体や素材、季節に合わせて色を選びます。",
     "look": "写真から視覚的な記憶を二から五つだけ残し、シンプルな幾何学形、塗りつぶしの色面、記号的な輪郭、わずかな重なりで小さな図形を組み立てます。中心を外したり、端に寄せたり、一部を切り取ったりしてもかまいません。色は意味で選びます。主役の正体、環境、素材、季節、気分をいちばんよく表す二から四色を写真から探し、植物なら葉の色、建物なら外壁の色、人物なら服の色、海なら水と光の色というように選んだうえで、明るく澄ませて主色、副色、差し色に分けます。背景は白に近いごく淡い色で、周りに大きな余白をとり、小さな言葉を数語そっと置きます。",
-    "traits": ["幾何学の形", "意味で選ぶ色", "塗りつぶしの色面", "小さな主役", "広い余白"],
+    "traits": ["幾何学図形", "意味に沿った配色", "塗りつぶした色面", "小さな主役", "広い余白"],
     "good": [
       "象徴的な色を持つ主役：緑の木、赤レンガの建物、黄色い服の人、海",
       "形がシンプルで幾何学化しやすい物：オレンジ、自転車、傘",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "의미 기반 배색 기하학 소품",
-    "tagline": "사진을 기하 색면의 작은 그래픽으로 줄이고, 색은 주인공의 정체, 재질, 계절에 맞춰 고릅니다.",
+    "name": "맑은 색면 풍경 · 평면 그래픽 요약 · 여행 안내서",
+    "old_name": "의미 기반 배색 기하학 소품",
+    "open": "밖에서 찍은 사진은 나무 그림자와 건물이 너무 빽빽해 보여서 어수선할 때가 있어요. 이 그림은 맑은 색 몇 가지를 골라 밝은 바탕 위에 작은 풍경으로 담아요.",
+    "points": [
+      {
+        "title": "가는 가로줄로 가볍게 뜬 전차",
+        "text": "물 위를 달리는 전차 그림에서는 주황빛이 도는 붉은 객차 두 량을 꽉 차고 묵직하게 칠했어요. 선로 아래 수면은 아주 연하게 그리고, 옅은 반사 위에 가느다란 가로줄 몇 개를 더했어요. 위쪽은 묵직하고 아래쪽은 가벼워서 전차 한 대가 수면 위를 미끄러지듯 지나가는 것처럼 보여요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "하늘색을 빌려 칠한 흰 구름",
+        "text": "웃는 얼굴 구름 그림 양옆에는 끝이 둥근 굵은 검은 선이 뻗어 있어 원래 낙서의 손짓을 살렸어요. 원본 사진 속 구름은 흰색이라 미색 종이에 옮기면 바탕색과 섞여 보여요. 그래서 하늘의 파란색을 구름에 가져와 칠했고, 구름의 경계가 또렷하게 드러나요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "프롬프트는 세 단계로 써요. 먼저 원본 사진에서 핵심 색 두 가지에서 네 가지를 고르고 맑게 다듬은 다음, 거의 흰색에 가까운 옅은 바탕에 얹어요. 이어서 장면을 작은 평면 기하 색면 작품으로 줄이고 화면을 가득 채우지 않아요. 마지막으로 빈 곳에 가느다란 글씨 몇 줄을 놓고 크기 차이를 주면 돼요.",
+    "trick_prompt": "원본 사진에서 핵심 색 2~4가지를 뽑아 탁한 기운을 걷어내고 맑게 다듬기, 거의 흰색에 가까운 옅은 바탕에 얹기, 주인공을 작은 크기의 평면 기하 색면 작품으로 요약하기, 넓은 여백 두기, 가볍고 섬세한 글씨 조금 배치하기.",
+    "when": "색이 선명한 여행 사진이나 일상의 작은 풍경에 두루 쓸 수 있어요. 바닷가 마을, 노을 아래의 에펠탑, 물 위의 전차, 또는 재미있는 구름 같은 장면이 잘 어울려요.",
+    "tagline": "사진을 작은 기하학적 색면 그래픽 하나로 압축하고, 색은 대상의 정체성이나 재질, 계절에 맞춰 골라요.",
     "look": "사진에서 시각적 기억 두 개에서 다섯 개만 남겨 단순한 기하 도형, 꽉 찬 색면, 상징적인 윤곽, 약간의 겹침으로 작은 그래픽 하나를 만듭니다. 중심에서 비켜나거나 가장자리에 붙거나 일부가 잘려도 됩니다. 색은 의미로 고릅니다. 주인공의 정체, 환경, 재질, 계절, 기분을 가장 잘 나타내는 두 가지에서 네 가지 색을 사진에서 찾는데, 식물이면 잎 색, 건물이면 외벽 색, 사람이면 옷 색, 바다면 물과 빛의 색을 고른 뒤 밝고 맑게 다듬어 주색, 보조색, 포인트 색으로 나눕니다. 배경은 흰색에 가까운 아주 옅은 색이고 둘레에 넓은 여백을 두며 작은 글자 몇 개를 가볍게 놓습니다.",
-    "traits": ["기하 도형", "의미 기반 색", "꽉 찬 색면", "작은 주인공", "넓은 여백"],
+    "traits": ["기하 도형", "의미에 맞춘 색", "꽉 찬 색면", "작은 크기의 주인공", "넓은 여백"],
     "good": [
       "대표 색이 있는 주인공: 초록 나무, 붉은 벽돌 건물, 노란 옷을 입은 사람, 바다",
       "형태가 단순해 기하 도형으로 바꾸기 쉬운 물건: 오렌지, 자전거, 우산",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مشهد هندسي بألوان مستمدة من المعنى",
-    "tagline": "يختزل الصورة في رسم صغير من كتل لونية هندسية، تُختار ألوانه بحسب ماهية العنصر وخامته وموسمه.",
+    "name": "منظر بألوان صافية · تبسيط مسطح بالأشكال · دليل سفر",
+    "old_name": "مشهد هندسي بألوان مستمدة من المعنى",
+    "open": "في صور الرحلات، قد تزدحم ظلال الأشجار والمباني فتبدو الصورة فوضوية. هنا لا يبقى سوى بضع مساحات لونية صافية ترسم مشهداً صغيراً على خلفية فاتحة.",
+    "points": [
+      {
+        "title": "خطوط أفقية رفيعة تخفف ثقل العربة",
+        "text": "في صورة القطار الكهربائي فوق الماء، تبدو عربتا القطار بلون برتقالي محمر كثيفتين وثقيلتين. أما سطح الماء تحت السكة فرُسم بخفة، وفي انعكاسه الباهت تظهر بضعة خطوط أفقية رفيعة. ثقل في الأعلى وخفة في الأسفل؛ فتبدو مجموعة العربات كلها كأنها تنزلق فوق سطح الماء.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "استعارة زرقة السماء لتلوين السحابة البيضاء",
+        "text": "في صورة السحابة البيضاء المبتسمة، تحافظ الخطوط السوداء السميكة ذات النهايات المستديرة، الممتدة على جانبيها، على حركة الرسم بالخربشة الأصلية. السحابة بيضاء في الصورة الأصلية، وكان لونها سيمتزج بالخلفية العاجية على الورق؛ لذلك استعارت زرقة السماء ولونت بها السحابة، فبرز حدها.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "اكتب الموجّه على ثلاث خطوات: اختر أولاً من الصورة الأصلية لونين إلى أربعة ألوان أساسية، ثم نقِّ هذه الألوان، ثم نسّقها مع خلفية فاتحة تكاد تكون بيضاء. بعد ذلك اختصر المشهد إلى تكوين هندسي مسطح صغير، واترك مساحة واسعة فارغة. أخيراً أضف بضعة أسطر رفيعة في المساحة الخالية، واجعل فرق الأحجام واضحاً.",
+    "trick_prompt": "استخرج من الصورة الأصلية لونين إلى أربعة ألوان أساسية ونقِّها بإزالة العكارة، واستخدم خلفية فاتحة جداً تكاد تكون بيضاء. اختصر العنصر الرئيسي إلى تكوين صغير من مساحات هندسية مسطحة، واترك مساحة واسعة فارغة، ثم أضف قليلاً من الكتابة الرفيعة والخفيفة.",
+    "when": "يناسب هذا الأسلوب صور السفر ذات الألوان الواضحة أو المشاهد اليومية الصغيرة: بلدة ساحلية، برج إيفل عند الغروب، قطار كهربائي فوق الماء، أو سحابة طريفة.",
+    "tagline": "يحوّل الصورة إلى رسم هندسي صغير من كتل لونية، ويختار الألوان بحسب هوية العنصر أو خامته أو موسمه.",
     "look": "لا يبقى من صورتك إلا ذكريتان إلى خمس ذكريات بصرية، تُجمع في رسم صغير واحد من أشكال هندسية بسيطة وكتل لونية مصمتة وحدود رمزية وقليل من التراكب؛ وقد يبتعد عن المركز أو يلامس حافة أو يُقتطع جزء منه. تُختار الألوان بحسب معناها: الألوان الاثنان إلى الأربعة في الصورة التي تمثل هوية العنصر أو محيطه أو خامته أو موسمه أو مزاجه أفضل تمثيل، كلون الأوراق للنبات، ولون الواجهة للمبنى، ولون الثياب للشخص، وألوان الماء والضوء للبحر، ثم تُفتَّح وتُنقّى لتتوزع بين لون رئيسي ولون ثانوي ولون إبراز. الخلفية درجة فاتحة جداً قريبة من البياض، مع فراغ واسع من كل جانب وكلمات صغيرة قليلة موضوعة فيه بخفة.",
-    "traits": ["أشكال هندسية", "ألوان يقودها المعنى", "كتل لونية مصمتة", "عنصر صغير", "فراغ واسع"],
+    "traits": ["أشكال هندسية", "ألوان بحسب المعنى", "كتل لونية مصمتة", "عنصر صغير الحجم", "مساحة بيضاء واسعة"],
     "good": [
       "عناصر لها لون مميز: شجرة خضراء، مبنى من الطوب الأحمر، شخص بثياب صفراء، البحر",
       "أشياء بسيطة يسهل تحويلها إلى هندسة: برتقالة، دراجة، مظلة",
